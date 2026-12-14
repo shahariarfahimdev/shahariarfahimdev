@@ -1,21 +1,34 @@
 # Shahariar Fahim
 
-I study Computer Systems Technology at City Tech and build projects in Java, TypeScript, and JavaScript. My work spans desktop software, interactive web tools, and browser games.
+**Computer Systems Technology · Software Development · NYC College of Technology (CUNY)**
+
+I build interactive web applications, developer tools, Java systems, mobile UI projects and games. Expected graduation: May 2027.
+
+[Developer portfolio](https://shahariarfahimdev.github.io/ShahariarFahimDev-Studio/) · [Secondary GitHub](https://github.com/FahimX)
 
 ## Featured projects
 
-| Project | What I built |
-| --- | --- |
-| [FahimX Terminal](https://github.com/shahariarfahimdev/fahimx-terminal) | A browser command sandbox with hands-on CLI lessons, command references, and translation across shells. |
-| [RescueRoute](https://github.com/shahariarfahimdev/RescueRoute) | A Java Swing rescue simulation that applies Dijkstra’s algorithm to a city grid with weighted roads and fuel limits. |
-| [CUNY Student Registration Portal](https://github.com/shahariarfahimdev/CUNY-Student-Registration-Portal) | An academic registration project using Java Servlets, JSP, JDBC, and MySQL. |
-| [Advanced React Calendar V2](https://github.com/shahariarfahimdev/Advanced-React-Calendar-V2) | A React calendar with year, month, and day views and calculated U.S. holidays. |
-| [Connect Four Web](https://github.com/shahariarfahimdev/Connect-4-Web) | A browser game with local multiplayer and a minimax opponent. |
+| Project | Engineering focus | Explore |
+| --- | --- | --- |
+| [FahimX Terminal](https://github.com/shahariarfahimdev/fahimx-terminal) | TypeScript, simulated shell, CLI education | [Vercel](https://fahimx-terminal.vercel.app) |
+| [The Last Five Minutes](https://github.com/shahariarfahimdev/The-Last-Five-Minutes) | RPG Maker MV, JavaScript, randomized puzzles and timed gameplay | [Pages](https://shahariarfahimdev.github.io/The-Last-Five-Minutes/) · [Vercel](https://the-last-five-minutes-web.vercel.app) |
+| [Flutter Android UI Lab](https://github.com/shahariarfahimdev/Flutter-Android-UI-Lab) | Dart, Flutter, interactive mobile layouts | [Web showcase](https://shahariarfahimdev.github.io/Flutter-Android-UI-Lab/) |
+| [Advanced React Calendar V2](https://github.com/shahariarfahimdev/Advanced-React-Calendar-V2) | React, Vite, calendar logic | [Pages](https://shahariarfahimdev.github.io/Advanced-React-Calendar-V2/) |
+| [CUNY Student Registration Portal](https://github.com/shahariarfahimdev/CUNY-Student-Registration-Portal) | Java, JSP, Servlets, JDBC, MySQL | [Browser showcase](https://shahariarfahimdev.github.io/CUNY-Student-Registration-Portal/) |
+| [RescueRoute](https://github.com/shahariarfahimdev/RescueRoute) | Java Swing, Dijkstra pathfinding | [Source](https://github.com/shahariarfahimdev/RescueRoute) |
+| [Cloud Cert Academy](https://github.com/FahimX/Cloud-Cert-Academy) | Independent cloud certification study tools | [Vercel](https://cloud-cert-academy.vercel.app) |
+| [G-23 Exam Master](https://github.com/FahimX/G23-Exam-Master) | Independent exam preparation | [Vercel](https://g23-exam-master.vercel.app) |
 
-## Project collections
+## Technology interests
 
-- **Java and databases.** [Course Enrollment Manager](https://github.com/shahariarfahimdev/Course-Enrollment-Manager), [Java Swing Calculator](https://github.com/shahariarfahimdev/Java-Swing-Calculator), and [JavaFX layouts](https://github.com/shahariarfahimdev/JavaFX-SceneBuilder-UI).
-- **Web apps and games.** [FahimOS 2.0.2](https://github.com/shahariarfahimdev/FahimOS-2.0.2), [Chronos Fall](https://github.com/shahariarfahimdev/Chronos-Fall), and [React Calendar 2026](https://github.com/shahariarfahimdev/react-calendar-2026).
-- **Learning tools.** [Cloud Certification Academy](https://github.com/FahimX/Cloud-Cert-Academy) and [G-23 Exam Master](https://github.com/FahimX/G23-Exam-Master) live on my [FahimX account](https://github.com/FahimX).
+Java · JavaScript · TypeScript · React · Flutter · Dart · SQL · Git · Web deployment
 
-For the full project index, visit my [developer portfolio](https://shahariarfahimdev.github.io/ShahariarFahimDev-Studio/Shahariar_Fahim_Portfolio/).
+## More projects
+
+- **Desktop and database:** [Course Enrollment Manager](https://github.com/shahariarfahimdev/Course-Enrollment-Manager), [Java Swing Calculator](https://github.com/shahariarfahimdev/Java-Swing-Calculator), [JavaFX UI](https://github.com/shahariarfahimdev/JavaFX-SceneBuilder-UI).
+- **Web and games:** [FahimOS 2.0.2](https://github.com/shahariarfahimdev/FahimOS-2.0.2), [Connect Four](https://github.com/shahariarfahimdev/Connect-4-Web), [Chronos Fall](https://github.com/shahariarfahimdev/Chronos-Fall).
+- **Prototypes:** [GreenMarket Connect](https://github.com/shahariarfahimdev/GreenMarket-Connect), [Smart Elevator](https://github.com/shahariarfahimdev/Smart-Elevator).
+
+Currently studying AWS cloud fundamentals and Microsoft Azure AI. Certification preparation is not an earned credential.
+
+Visit my [complete portfolio](https://shahariarfahimdev.github.io/ShahariarFahimDev-Studio/Shahariar_Fahim_Portfolio/) for project details and additional work. Deployment links are provided for exploration; availability may change.

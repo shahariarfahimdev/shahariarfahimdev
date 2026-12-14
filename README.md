@@ -13,6 +13,7 @@ I build interactive web applications, developer tools, Java systems, mobile UI p
 | [FahimX Terminal](https://github.com/shahariarfahimdev/fahimx-terminal) | TypeScript, simulated shell, CLI education | [Vercel](https://fahimx-terminal.vercel.app) |
 | [The Last Five Minutes](https://github.com/shahariarfahimdev/The-Last-Five-Minutes) | RPG Maker MV, JavaScript, randomized puzzles and timed gameplay | [Pages](https://shahariarfahimdev.github.io/The-Last-Five-Minutes/) · [Vercel](https://the-last-five-minutes-web.vercel.app) |
 | [Flutter Android UI Lab](https://github.com/shahariarfahimdev/Flutter-Android-UI-Lab) | Dart, Flutter, interactive mobile layouts | [Web showcase](https://shahariarfahimdev.github.io/Flutter-Android-UI-Lab/) |
+| [Interactive Pixel Fish](https://github.com/shahariarfahimdev/Interactive-Pixel-Fish) | Flutter, Dart, pixel art and reactive color state | [Live demo](https://shahariarfahimdev.github.io/Interactive-Pixel-Fish/) |
 | [Advanced React Calendar V2](https://github.com/shahariarfahimdev/Advanced-React-Calendar-V2) | React, Vite, calendar logic | [Pages](https://shahariarfahimdev.github.io/Advanced-React-Calendar-V2/) |
 | [CUNY Student Registration Portal](https://github.com/shahariarfahimdev/CUNY-Student-Registration-Portal) | Java, JSP, Servlets, JDBC, MySQL | [Browser showcase](https://shahariarfahimdev.github.io/CUNY-Student-Registration-Portal/) |
 | [RescueRoute](https://github.com/shahariarfahimdev/RescueRoute) | Java Swing, Dijkstra pathfinding | [Source](https://github.com/shahariarfahimdev/RescueRoute) |

@@ -1,3 +1,4 @@
+<img width="720" height="1280" alt="6dc49dbec82f41d87f40472883d44aa6" src="https://github.com/user-attachments/assets/33f36e48-cbfd-4214-aa4d-7f2d7666de1e" />
 # Shahariar Fahim
 
 **Computer Systems Technology · Software Development · NYC College of Technology (CUNY)**

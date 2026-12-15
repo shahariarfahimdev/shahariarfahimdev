@@ -3,6 +3,10 @@
 **Computer Systems Technology · Software Development · NYC College of Technology (CUNY)**
 
 I build interactive web applications, developer tools, Java systems, mobile UI projects and games. Expected graduation: May 2027.
+<img align="right"
+     src="./assets/coding-panda.webp"
+     width="240"
+     alt="Midnight Coding Panda" />
 
 [Developer portfolio](https://shahariarfahimdev.github.io/ShahariarFahimDev-Studio/) · [Secondary GitHub](https://github.com/FahimX)
 

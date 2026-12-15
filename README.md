@@ -1,15 +1,14 @@
-<img width="720" height="1280" alt="6dc49dbec82f41d87f40472883d44aa6" src="https://github.com/user-attachments/assets/33f36e48-cbfd-4214-aa4d-7f2d7666de1e" />
 # Shahariar Fahim
+
+<img align="right" width="150" alt="Midnight coding panda" src="https://github.com/user-attachments/assets/33f36e48-cbfd-4214-aa4d-7f2d7666de1e" />
 
 **Computer Systems Technology · Software Development · NYC College of Technology (CUNY)**
 
 I build interactive web applications, developer tools, Java systems, mobile UI projects and games. Expected graduation: May 2027.
-<img align="right"
-     src="./assets/coding-panda.webp"
-     width="240"
-     alt="Midnight Coding Panda" />
 
 [Developer portfolio](https://shahariarfahimdev.github.io/ShahariarFahimDev-Studio/) · [Secondary GitHub](https://github.com/FahimX)
+
+<br clear="all" />
 
 ## Featured projects
 
